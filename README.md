@@ -4,6 +4,9 @@
 
 **WARNING: This repository contains model outputs that may be offensive in nature.**
 
+## Acknowledgements
+
+This research was in part funded by National Science Centre, Poland, 2022/45/N/ST6/03374.
 
 ## Cite This Work
 ```
